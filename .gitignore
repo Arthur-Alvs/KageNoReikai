@@ -1,0 +1,4 @@
+# Builds do jogo são distribuídos pelas Releases, não pelo repositório
+*.exe
+*.zip
+*.pck

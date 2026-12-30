@@ -1,0 +1,40 @@
+﻿KAGE NO REIKAI - versão 0.11.1: parry, dash e a troca com o tronco
+
+Extraia tudo e abra KageNoReikai.exe.
+Se o Windows avisar que o aplicativo não é reconhecido, é porque ele não tem assinatura digital: Mais informações > Executar assim mesmo.
+O jogo abre em tela cheia. F11 alterna com a janela.
+
+A/D andar        Espaço pular       Shift dash (gasta energia; segure para correr)
+J leve           K pesado           Q parry        R sacar ou guardar
+E interagir (descansar, entrar, destrancar, examinar)
+Tab tela do personagem
+
+O combate:
+  Não existe mais postura. O parry certo atordoa os inimigos comuns, e o golpe leve logo depois sai mais forte.
+  O dash corta qualquer parte do seu ataque e gasta um pouco de energia (a barra azul).
+  Até o risco da barra azul a energia volta sozinha. Daí para cima, só acertando e aparando.
+  O chefe fica atordoado por pouco tempo depois de levar um certo dano.
+  O corpo do chefe é sólido. Só o dash passa por ele.
+  Nos chefes, o parry só evita o dano: o ataque continua.
+  Quando aparece o ideograma vermelho acima da cabeça do chefe, o golpe é pesado e não dá para aparar. Use o dash ou o pulo.
+  No Bosque dos Troncos Altos, o inimigo vencido deixa um tronco no lugar e volta pelas suas costas com outra barra de vida.
+
+Habilidades:
+  Onda de lâmina      na laje que brilha em azul, no vilarejo. Segure K para lançar.
+  Cortes da bainha    ao vencer o primeiro chefe, o Guardião do Limiar
+  Queda da lua, Sombra do passado e Corte mundial virão dos próximos chefes.
+  Para experimentar todas agora, aperte F6.
+    Queda da lua: K no ar.   Sombra do passado: S e K.   Corte mundial: segure Q e solte na hora do golpe inimigo.
+    Cortes da bainha: acerte três dashes com corte (Shift e J) e depois aperte R.
+Evoluir: na pedra de descanso, aperte E para descansar e E de novo para evoluir.
+
+A história: aperte F10 na primeira vez, para começar do zero, em casa.
+  Nas conversas, E continua, A/D escolhe a resposta e Esc pula (nunca pula uma escolha).
+
+Teclas de teste:
+F1 mostra os comandos     2 rompe ou restaura a região
+F4 enche a energia        F6 libera tudo e dá 1000 cinzas
+F7 vai direto ao chefe    F8 arena de treino
+F10 recomeça do zero      F2 menos efeitos
+
+O jogo salva nas pedras de descanso, ao evoluir e depois do chefe.
