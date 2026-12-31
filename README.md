@@ -47,7 +47,7 @@
 ## Como jogar
 
 1. Baixe o arquivo `KageNoReikai_v0.11.1_Windows.zip` na
-   [página de Releases](https://github.com/PretoZuim/KageNoReikai/releases).
+   [página de Releases](https://github.com/Arthur-Alvs/KageNoReikai/releases).
 2. Extraia tudo em uma pasta.
 3. Abra `KageNoReikai.exe`.
 
