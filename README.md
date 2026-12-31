@@ -1,14 +1,48 @@
-# Kage no Rekai
+<p align="center">
+  <img src="screenshots/titulo.jpg" alt="Kage no Rekai — personagem diante do portão torii ao pôr do sol" width="100%">
+</p>
 
-![Versão](https://img.shields.io/badge/versão-0.11.1-blue)
-![Plataforma](https://img.shields.io/badge/plataforma-Windows-0078D6?logo=windows)
-![Status](https://img.shields.io/badge/status-em%20desenvolvimento-orange)
+<h1 align="center">Kage no Rekai</h1>
 
-Jogo de ação em que o combate gira em torno do **parry**: aparar no momento
-certo atordoa os inimigos e abre espaço para o contra-ataque. Explore,
-enfrente chefes e evolua nas pedras de descanso.
+<p align="center">
+  <img src="https://img.shields.io/badge/versão-0.11.1-blue" alt="Versão 0.11.1">
+  <img src="https://img.shields.io/badge/plataforma-Windows-0078D6?logo=windows" alt="Plataforma: Windows">
+  <img src="https://img.shields.io/badge/status-em%20desenvolvimento-orange" alt="Status: em desenvolvimento">
+  <img src="https://img.shields.io/badge/engine-Godot-478CBF?logo=godotengine&logoColor=white" alt="Engine: Godot">
+</p>
+
+<p align="center">
+  Jogo de ação em que o combate gira em torno do <strong>parry</strong>: aparar no momento
+  certo atordoa os inimigos e abre espaço para o contra-ataque. Explore,
+  enfrente chefes e evolua nas pedras de descanso.
+</p>
 
 > **Versão atual: 0.11.1 (Windows)** — parry, dash e a troca com o tronco.
+
+## Capturas de tela
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="screenshots/exploracao-neve.jpg" alt="Exploração na região nevada">
+      <br><em>Exploração — região nevada</em>
+    </td>
+    <td align="center" width="50%">
+      <img src="screenshots/chefe-guardiao.jpg" alt="Luta contra o chefe Guardião do Limiar">
+      <br><em>Chefe — Guardião do Limiar</em>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="screenshots/chefes-shoji.jpg" alt="Luta contra as chefes As Que Voltaram atrás da porta de shoji rompida">
+      <br><em>Chefes — As Que Voltaram</em>
+    </td>
+    <td align="center" width="50%">
+      <img src="screenshots/buda-quebrado.jpg" alt="O Buda colossal com o selo rompido, entre plataformas flutuantes">
+      <br><em>O selo rompido</em>
+    </td>
+  </tr>
+</table>
 
 ## Como jogar
 
